@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Canh Học</string>
+    <string name="tab_monitor">Giám sát</string>
+    <string name="tab_stats">Thống kê</string>
+    <string name="tab_settings">Cài đặt</string>
+    <string name="tab_diagnostics">Kiểm thử</string>
+    <string name="offline_privacy_badge">Ngoại tuyến • Không lưu ảnh</string>
+    <string name="permission_camera_title">Cần quyền truy cập camera trước</string>
+    <string name="permission_camera_desc">Canh Học xử lý hình ảnh trực tiếp trên điện thoại bằng ML Kit để phát hiện có mặt và tư thế ngồi. Không lưu ảnh, không quay video và không gửi dữ liệu lên mạng.</string>
+    <string name="permission_camera_button">Cấp quyền Camera</string>
+    <string name="permission_open_settings">Mở Cài đặt ứng dụng</string>
+    <string name="btn_start">Bắt đầu</string>
+    <string name="btn_pause">Tạm nghỉ</string>
+    <string name="btn_resume">Tiếp tục</string>
+    <string name="btn_end">Kết thúc</string>
+    <string name="btn_mute_siren">Tắt còi</string>
+    <string name="btn_unmute_siren">Bật lại còi</string>
+    <string name="btn_test_siren">Thử còi 5 giây</string>
+    <string name="btn_calibrate_posture">Đặt góc chuẩn</string>
+    <string name="btn_run_all_tests">Chạy tất cả kiểm tra</string>
+    <string name="cd_camera_preview">Khung xem trước camera trước để giám sát buổi học</string>
+    <string name="cd_siren_status">Biểu tượng trạng thái còi cảnh báo</string>
+    <string name="cd_posture_status">Biểu tượng trạng thái tư thế ngồi</string>
+    <string name="cd_delete_session">Xóa buổi học</string>
+    <string name="cd_expand_session">Xem chi tiết sự kiện buổi học</string>
+</resources>

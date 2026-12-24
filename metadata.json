@@ -1,0 +1,6 @@
+{
+  "name": "Canh Học",
+  "description": "Ứng dụng ngoại tuyến giám sát việc học và tư thế ngồi bằng CameraX và ML Kit, bảo mật tuyệt đối không cần Internet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
